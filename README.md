@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Harjot Singh (jotchatwal)
+# 👋 Hi, I'm Harjot Singh 
 
 **Experienced Analyst | AI Solutions | Data Science | Generative AI | RAG | Financial Forecasting**
 
